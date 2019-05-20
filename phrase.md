@@ -7,6 +7,7 @@ I didn't know whether his story was true or not, but I decided to give him the b
 我不知道他說的是真是假，不過我決定姑且相信他這一次。
 
 **a blessing in disguise**
+
 something that seems bad or unlucky at first, but results in something good happening later
 禍中之福，因禍得福
 
@@ -14,6 +15,7 @@ Losing that job was a blessing in disguise really.
 失去那份工作真是因禍得福。
 
 **bite off more than you can chew**
+
 informal
 to try to do something that is too difficult for you
 承擔力所不及的事；不自量力
