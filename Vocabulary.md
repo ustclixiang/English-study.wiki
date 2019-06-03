@@ -16,3 +16,10 @@ n.	预防剂; 预防用品; 预防法; 避孕用品;
 adj.	<地>多效性的，多向性的;
 [例句]The Experimental Research of Pleiotropic Protection of Simvastatin on Myocardium
 辛伐他汀对心肌多效性保护作用的实验研究
+
+** dip  verb UK ​  /dɪp/ US ​  /dɪp/ -pp-**
+vt.浸；（把烛芯浸在融蜡里）制造（蜡烛）；把（汽车前灯）的远光调为近光；洗药水浴
+vt.& vi.（使）微降，（使）下沉；（使）向下再向上
+n.浏览；（通常指暂时的）减少；洗澡；倾斜
+vi.浸水；提取；（轻度或暂时地）减少；浏览
+
